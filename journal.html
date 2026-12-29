@@ -50,7 +50,7 @@
     accessForm.addEventListener('submit',async event=>{event.preventDefault();await joinTrip(inviteInput.value.trim().toUpperCase(),guestNameInput.value.trim())});
     document.querySelector('#cancelEdit').addEventListener('click',resetEditor);
     document.querySelector('#refreshButton').addEventListener('click',loadEntries);
-    if(inviteCode&&guestName)joinTrip(inviteCode,guestName);
+    if(inviteCode)joinTrip(inviteCode,guestName||'旅行成员');
   </script>
 </body>
 </html>
